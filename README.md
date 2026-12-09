@@ -39,6 +39,20 @@ Available materials:
 - **Chapter 2 — Practical Work**
   - Practical exercises reinforcing authentication, password security, and access-control concepts.
     
+### Chapter 3 — Network Security: Protocol Threats, Attacks and Defenses
+
+**Status: Available**
+
+Chapter 3 examines the security of network communication, starting from the OSI and TCP/IP models and the core protocols (TCP, UDP, IP, ICMP, ARP, DNS). It analyzes reconnaissance, sniffing, traffic analysis, man-in-the-middle, spoofing and poisoning attacks, denial-of-service and distributed denial-of-service techniques, and IP fragmentation attacks. The chapter concludes with layered defense mechanisms, including firewalls, DMZs, IDS/IPS, segmentation, VPNs, secure communication, monitoring, and the Zero Trust model.
+
+Available materials:
+
+- **Chapter 3 — Theory**
+  - *Network Security: Protocol Threats, Attacks and Defenses*
+- **Chapter 3 — Practical Work**
+  - Practical exercises reinforcing protocol analysis, network attack identification, traffic inspection, and defensive configuration concepts
+
+
 ### Recommended Use
 
 Students are encouraged to:
